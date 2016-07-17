@@ -17,3 +17,8 @@
 
 * [Chapter 3](https://www.dropbox.com/s/ggbyn9o0duu8tv8/Chapter%203.rar?dl=0)
 
+* [Chapter 4](https://www.dropbox.com/s/mrc8vn9codvkce9/Chapter%204.rar?dl=0)
+
+* [Chapter 5](https://www.dropbox.com/s/l2cns8jpud6les4/Chapter%205.rar?dl=0)
+
+* [Chapter 6](https://www.dropbox.com/s/y43a2q5dwn0jm34/Chapter%206.rar?dl=0)
