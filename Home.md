@@ -22,3 +22,7 @@
 * [Chapter 5](https://www.dropbox.com/s/l2cns8jpud6les4/Chapter%205.rar?dl=0)
 
 * [Chapter 6](https://www.dropbox.com/s/y43a2q5dwn0jm34/Chapter%206.rar?dl=0)
+
+* [Chapter 7](https://www.dropbox.com/s/crzwg6lkspaqwdt/Chapter%207.rar?dl=0)
+
+* [Chapter 8](https://www.dropbox.com/s/92100l15ppwgih9/Chapter%208.rar?dl=0)
