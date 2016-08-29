@@ -26,3 +26,5 @@
 * [Chapter 7](https://www.dropbox.com/s/crzwg6lkspaqwdt/Chapter%207.rar?dl=0)
 
 * [Chapter 8](https://www.dropbox.com/s/92100l15ppwgih9/Chapter%208.rar?dl=0)
+
+* [HTML Revision Assignments](https://www.dropbox.com/s/j9b0a3nyxc3fi90/HTML%20Revision_Assignment.rar?dl=0)
